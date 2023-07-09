@@ -85,3 +85,71 @@ Il y a aussi quelques détails importants à noter :
 Les attaques liées aux capacités et qui n'ont pas de compétence de combat seront importées partiellement. Il sera alors nécessaire de régler la défense visée par l'attaque (Parade ou Esquive), ou si le pouvoir ne fait pas de jet d'attaque.
 
 Il sera également nécessaire de sélectionner la défense utilisée pour le jet de défense. Par défaut, ce sera la robustesse qui sera utilisée.
+
+## Véhicule
+
+![vehicule](https://github.com/Zakarik/foundry-mm3/assets/8583530/ff45925f-ceba-452f-8c38-c8c587c8f483)
+
+Le premier onglet est similaire, en plus simple, à celui des personnages, donc je ne vais que m'attarder sur le second onglet.
+
+1. Le coût total du véhicule, calculé automatiquement (et dont les détails sont accessibles par un clique dessus).
+
+2. Les caractéristiques du véhicule. Seul la colonne "Rang" sert à calculer le coût, le divers est là pour les différents bonus et la base est auto-calculée selon la taille.
+
+3. L'endroit pour indiquer le coût de l'effet du mouvement de base.
+
+4. La taille du véhicule, qui détermine la base des caractéristiques. Il s'agit d'une liste déroulante
+
+5. Les particularités du véhicule, avec leur coût a rentrer en haut à gauche.
+
+6. Si le véhicule dispose de pouvoirs. Fonctionne de la même façon que pour les personnages.
+
+## QG
+
+![qg](https://github.com/Zakarik/foundry-mm3/assets/8583530/82f99eed-7466-4e32-a36c-1a1fdb9da55e)
+
+Très similaire au véhicule, à l'exception du fait qu'il n'y a que la taille (toujours une liste déroulante), la robustesse et les particularités.
+
+Le coût est également automatiquement calculé.
+
+## Pouvoirs
+
+![pouvoirsstandard](https://github.com/Zakarik/foundry-mm3/assets/8583530/3be5eeb7-fde0-41bd-866e-fff9a676de6b)
+
+Nom
+
+Type. Il s'agit d'une liste déroulante.
+
+S'il s'agit d'un pouvoir standard, alternatif ou dynamique.
+
+Les descripteurs. Il est possible d'en ajouter en cliquant sur le bouton "Ajouter".
+
+La description RP.
+
+Les détails techniques.
+
+L'image.
+
+Les actions, la portée et la durée. Il s'agit à chaque fois de listes déroulantes.
+
+Le coût du pouvoir. Les cases modifiables sont le Rang, la Base du PP/Rang et le Divers. Si le PP/Rang descend à 0 ou au-dessous, il devient automatiquement 1:2, 1:3, 1:4, etc. C'est à dire que, si on regarde l'exemple, 2 points de rang coûteront 1PP (voir le manuel pour le détail des règles)
+
+Les Extras et Défauts (ajoutable avec le + en haut à droite de chaque encart). Il y a leur coût et deux boutons : **Fixe**, c'est un coût fixe qui s'ajoute au coût du pouvoir (ou diminue le coût du pouvoir pour les Défauts). **Par Rang**, c'est un coût qui augmente le coût Par Rang du pouvoir (ou le diminue pour les défauts). Les deux boutons peuvent être sélectionnés en même temps pour un coût **Fixe Par Rang**, cela signifie que l'Extras/le Défaut a des rangs, et qu'ils s'ajoutent en coût fixe au pouvoir. (Voir le manuel pour les détails de fonctionnement).
+
+### Alternatif
+
+![pouvoiralternatif](https://github.com/Zakarik/foundry-mm3/assets/8583530/491ec108-febc-4304-96e2-f92ff69ed3cc)
+
+Un pouvoir alternatif est quasiment identique à un pouvoir standard, sauf l'encart Coût.
+
+Vous pourrez voir un "Coût total théorique" et un "Coût total final". Le coût total théorique correspond au coût du pouvoir (intégrant le coût de l'effet alternatif, a savoir "1"), tandis que le coût total final sera de 1, car un pouvoir alternatif a toujours a un coût de "1".
+
+### Dynamique
+
+![pouvoirdynamique](https://github.com/Zakarik/foundry-mm3/assets/8583530/15725b13-a377-4c24-bae8-3e01711ec656)
+
+Un pouvoir dynamique est, là encore, quasiment identique a un pouvoir standard, sauf l'encart Coût.
+
+Vous pourrez voir un "Coût total (principal)" et un "Coût total (secondaire)". Le coût total principal correspond au coût du pouvoir s'il est un pouvoir principal, donc de base il a un modificateur de 1, correspondant donc a un pouvoir dynamique simple.
+
+Le coût total secondaire correspond au coût du pouvoir s'il est un pouvoir alternatif d'un éventail, à savoir "2", car il s'agit alors d'un pouvoir alternatif dynamique.
