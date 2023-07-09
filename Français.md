@@ -116,25 +116,25 @@ Le coût est également automatiquement calculé.
 
 ![pouvoirsstandard](https://github.com/Zakarik/foundry-mm3/assets/8583530/3be5eeb7-fde0-41bd-866e-fff9a676de6b)
 
-Nom
+1. Nom
 
-Type. Il s'agit d'une liste déroulante.
+2. Type. Il s'agit d'une liste déroulante.
 
-S'il s'agit d'un pouvoir standard, alternatif ou dynamique.
+3. S'il s'agit d'un pouvoir standard, alternatif ou dynamique.
 
-Les descripteurs. Il est possible d'en ajouter en cliquant sur le bouton "Ajouter".
+4. Les descripteurs. Il est possible d'en ajouter en cliquant sur le bouton "Ajouter".
 
-La description RP.
+5. La description RP.
 
-Les détails techniques.
+6. Les détails techniques.
 
-L'image.
+7. L'image.
 
-Les actions, la portée et la durée. Il s'agit à chaque fois de listes déroulantes.
+8. Les actions, la portée et la durée. Il s'agit à chaque fois de listes déroulantes.
 
-Le coût du pouvoir. Les cases modifiables sont le Rang, la Base du PP/Rang et le Divers. Si le PP/Rang descend à 0 ou au-dessous, il devient automatiquement 1:2, 1:3, 1:4, etc. C'est à dire que, si on regarde l'exemple, 2 points de rang coûteront 1PP (voir le manuel pour le détail des règles)
+9. Le coût du pouvoir. Les cases modifiables sont le Rang, la Base du PP/Rang et le Divers. Si le PP/Rang descend à 0 ou au-dessous, il devient automatiquement 1:2, 1:3, 1:4, etc. C'est à dire que, si on regarde l'exemple, 2 points de rang coûteront 1PP (voir le manuel pour le détail des règles)
 
-Les Extras et Défauts (ajoutable avec le + en haut à droite de chaque encart). Il y a leur coût et deux boutons : **Fixe**, c'est un coût fixe qui s'ajoute au coût du pouvoir (ou diminue le coût du pouvoir pour les Défauts). **Par Rang**, c'est un coût qui augmente le coût Par Rang du pouvoir (ou le diminue pour les défauts). Les deux boutons peuvent être sélectionnés en même temps pour un coût **Fixe Par Rang**, cela signifie que l'Extras/le Défaut a des rangs, et qu'ils s'ajoutent en coût fixe au pouvoir. (Voir le manuel pour les détails de fonctionnement).
+10. Les Extras et Défauts (ajoutable avec le + en haut à droite de chaque encart). Il y a leur coût et deux boutons : **Fixe**, c'est un coût fixe qui s'ajoute au coût du pouvoir (ou diminue le coût du pouvoir pour les Défauts). **Par Rang**, c'est un coût qui augmente le coût Par Rang du pouvoir (ou le diminue pour les défauts). Les deux boutons peuvent être sélectionnés en même temps pour un coût **Fixe Par Rang**, cela signifie que l'Extras/le Défaut a des rangs, et qu'ils s'ajoutent en coût fixe au pouvoir. (Voir le manuel pour les détails de fonctionnement).
 
 ### Alternatif
 
