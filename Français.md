@@ -65,15 +65,15 @@ Le symbole du cahier ouvre un peu plus d'option sur une attaque personnalisée, 
 ### Pouvoirs, Talents et Équipements
 ![wiki_5](https://github.com/Zakarik/foundry-mm3/assets/8583530/4c6df87c-9c8a-45c3-8515-bad5a90cedd2)
 
-La présentation d'un pouvoir standard. Toutes les informations sont visible, et il est possible de les envoyer dans le tchat grâce au bouton avec le symbole du dé. Cela fera aussi, automatiquement, un test d'effet. Dans les Extras et Défauts, lorsqu'il y en a, vous pouvez voir un petit symbole i à côté, qui vous donne accès à la description du modificateur lorsque vous passez votre souris dessus.
+1. La présentation d'un pouvoir standard. Toutes les informations sont visible, et il est possible de les envoyer dans le tchat grâce au bouton avec le symbole du dé. Cela fera aussi, automatiquement, un test d'effet. Dans les Extras et Défauts, lorsqu'il y en a, vous pouvez voir un petit symbole i à côté, qui vous donne accès à la description du modificateur lorsque vous passez votre souris dessus.
 
-Il s'agit d'un pouvoir alternatif. Il dispose, en plus des informations standards, d'une liste déroulante ("Pouvoir principal : Choisir" dans l'exemple), qui vous permet de l'associer à un autre pouvoir. Ca ne fonctionnera que si le véritable coût total du pouvoir (moins l'effet alternatif, qui coûte 1) est inférieur ou égal au pouvoir principal que vous choisissez. L'effet que ça aura sur la présentation est simple : Un pouvoir alternatif sera mis directement à la suite de son pouvoir principal. Il n'y a pas de limite en nombre de pouvoir alternatif assigné a un pouvoir principal.
+1. Il s'agit d'un pouvoir alternatif. Il dispose, en plus des informations standards, d'une liste déroulante ("Pouvoir principal : Choisir" dans l'exemple), qui vous permet de l'associer à un autre pouvoir. Ca ne fonctionnera que si le véritable coût total du pouvoir (moins l'effet alternatif, qui coûte 1) est inférieur ou égal au pouvoir principal que vous choisissez. L'effet que ça aura sur la présentation est simple : Un pouvoir alternatif sera mis directement à la suite de son pouvoir principal. Il n'y a pas de limite en nombre de pouvoir alternatif assigné a un pouvoir principal.
 
-Il s'agit d'un pouvoir dynamique. Il peut être alternatif ou non, c'est à dire que vous pouvez choisir un pouvoir principal (toujours via liste déroulante, il s'agit de "Pouvoir principal" dans l'exemple), ce qui en fera un pouvoir alternatif dynamique, avec les mêmes restrictions qu'au-dessus. Si aucun autre pouvoir principal n'est choisi, cela fait du pouvoir, un pouvoir principal et des pouvoirs alternatifs peuvent lui être assignés. La spécificité est qu'il dispose aussi d'une case à droite de "Rang:" qui vous permet de faire varier son rang jusqu'à un coût maximum soit, selon si c'est un pouvoir principal ou non, équivalent à son propre coût ou équivalent au coût de son pouvoir principal.
+2. Il s'agit d'un pouvoir dynamique. Il peut être alternatif ou non, c'est à dire que vous pouvez choisir un pouvoir principal (toujours via liste déroulante, il s'agit de "Pouvoir principal" dans l'exemple), ce qui en fera un pouvoir alternatif dynamique, avec les mêmes restrictions qu'au-dessus. Si aucun autre pouvoir principal n'est choisi, cela fait du pouvoir, un pouvoir principal et des pouvoirs alternatifs peuvent lui être assignés. La spécificité est qu'il dispose aussi d'une case à droite de "Rang:" qui vous permet de faire varier son rang jusqu'à un coût maximum soit, selon si c'est un pouvoir principal ou non, équivalent à son propre coût ou équivalent au coût de son pouvoir principal.
 
-Il s'agit des talents, avec leur description et leur rang.
+3. Il s'agit des talents, avec leur description et leur rang.
 
-Il s'agit des équipements, avec leur coût. Sur la droite, il y a un décompte des Points d'équipements utilisés qui est fait, avec l'actuel / le maximum disponible.
+4. Il s'agit des équipements, avec leur coût. Sur la droite, il y a un décompte des Points d'équipements utilisés qui est fait, avec l'actuel / le maximum disponible.
 
 ### Importations (A venir dans la prochaine version)
 
