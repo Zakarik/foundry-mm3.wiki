@@ -2,7 +2,7 @@
 Le système est composé de trois fiches d'acteurs et de quatre fiches d'objets.
 
 **Les acteurs sont :**
-* Personnage : Les héros ou méchants.
+* [Personnage](https://github.com/Zakarik/foundry-mm3/wiki/Fran%C3%A7ais#personnage) : Les héros ou méchants.
 * Véhicule : Les véhicules.
 * QG : Le ou les QG des héros / méchants.
 
