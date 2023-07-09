@@ -31,7 +31,7 @@ Le système est composé de trois fiches d'acteurs et de quatre fiches d'objets.
 ### Caractéristiques & Compétences
 ![Caractéristiques & Compétences](https://github.com/Zakarik/foundry-mm3/assets/8583530/df46bb7a-0a04-49af-9612-85d71ba847c0)
 1. Les caractéristiques. Seul la colonne "Base" est utilisée pour le calcul des PP, la colonne "Divers" étant utilisée pour tous les autres bonus.
-2. Les compétences. Les colonnes "Total" et "Carac." sont automatiquement calculées. La colonne "Rang" est celle qui sert au calcul des PP. La colonne "Autre" sert pour tous les autres bonus. Il est possible d'ajouter des compétences au "Combat au contact", "Combat à distance" et "Expertise" en cliquant sur les boutons ajouter correspondant. Voir ci-dessous pour quelques détails pour _Expertise_.
+2. Les compétences. Les colonnes "Total" et "Carac." sont automatiquement calculées. La colonne "Rang" est celle qui sert au calcul des PP. La colonne "Autre" sert pour tous les autres bonus. Il est possible d'ajouter des compétences au "Combat au contact", "Combat à distance" et "Expertise" en cliquant sur les boutons ajouter correspondant. Voir ci-dessous pour quelques détails pour _Expertise_. Vous pouvez faire un jet en cliquant sur le nom de la compétence (ou sur le symbole du dé pour "Combat au contact", "Combat à distance", "Expertise").
 3. C'est ici que vous pouvez rentrer vos PP de départ et les PP que vous gagnez au fur et à mesure, qui servent à définir vos PP totaux.
 4. C'est ici que vous pouvez rentrer vos points d'héroismes restants. Chaque fois que vous prenez une blessure (un échec au jet de robustesse), vous les mettrez ici et ça s'appliquera en malus aux prochains jets de robustesses.
 5. Voici vos défenses. Les colonnes "Total" et "Carac." sont auto-calculées. La colonne "Point" participe au calcul des PP. La colonne "Divers" sert pour tous les autres bonus. Les DD d'Esquive et de Parade sont auto-calculés.
@@ -39,3 +39,49 @@ Le système est composé de trois fiches d'acteurs et de quatre fiches d'objets.
 7. Les Stratégies et États. Lorsque vous utilisez une stratégie, c'est ici que vous rentrerez les bonus / malus que ça vous donne. Il vous suffit de rentrer une seule des deux valeurs, la seconde est alors auto-calculée. Pour les États, ça vous permet d'indiquer les éventuels malus que vous avez lorsque vous les subissez en Attaque ou pour vos Rangs d'Effets.
 
 8. C'est ici que vous prenez quelques notes et pouvez noter les états dont vous souffrez.
+
+***
+**EXPERTISE**
+
+![Expertise](https://github.com/Zakarik/foundry-mm3/assets/8583530/5882b4de-458f-4743-b748-15384e747110)
+
+Il est formaté exactement comme le reste, mais avec une petite spécificité.
+Vous pouvez cliquer sur l'abréviation de la caractéristique ("INT") pour changer la caractéristique liée.
+
+**ATTAQUE**
+
+![Attaque](https://github.com/Zakarik/foundry-mm3/assets/8583530/7a67ef2c-911d-4887-989f-5f1a1798f439)
+
+L'**encart rouge** vous montre à quoi ressemble une attaque ajoutée automatiquement via une compétence de combat. Vous avez le nom, le score d'Attaque (qui vient de la compétence), quel score il faut obtenir sur le dé pour faire un critique, le rang d'effet du pouvoir et enfin le jet de défense pour se défendre contre l'attaque. Il y a aussi un encart pour noter des détails utiles sur l'attaque.
+
+Le symbole du cahier ouvre les options avancées que vous pouvez voir dans l'**encart bleu**. Dans ces options avancées, vous pouvez régler l'attaque pour qu'elle ne fasse aucun jet d'attaque et affiche uniquement le DD de défense à battre. Il est aussi possible de régler le score de base du jet de défense (15 pour la robustesse et 10 pour les autres, par défaut), auquel s'ajoute le rang d'effet. **Attention **: Si vous changez la défense APRES avoir réglé la base du jet de défense, celui-ci sera remis au score par défaut pour la nouvelle défense.
+
+L'**encart vert** est une attaque ajoutée via le bouton "Ajouter" en bas des attaques. Ca se présente de la même façon qu'une attaque de l'encart rouge, saut que l'attaque n'est pas auto-calculée, et il faut rentrer un score dans la case. La poubelle sur la droite permet de détruire ce genre d'attaque.
+
+Le symbole du cahier ouvre un peu plus d'option sur une attaque personnalisée, comme vous pouvez le voir dans l'**encart jaune**. Vous pouvez ainsi régler, en plus de ce qui a été dit précédemment, sur quelle DD l'attaque se base (Parade ou Esquive) et le nom ("A définir", dans l'exemple).
+
+**A savoir : Le système prend en charge le ciblage. C'est à dire que si vous ciblez un token ennemi sur le plateau de jeu lors du jet d'attaque, celui-ci indiquera si l'attaque touche ou non. Si l'attaque touche, le défenseur et le MJ auront un bouton au-dessous du jet pour pouvoir lancer directement le jet de défense rentré dans la fiche.**
+
+### Pouvoirs, Talents et Équipements
+![wiki_5](https://github.com/Zakarik/foundry-mm3/assets/8583530/4c6df87c-9c8a-45c3-8515-bad5a90cedd2)
+
+La présentation d'un pouvoir standard. Toutes les informations sont visible, et il est possible de les envoyer dans le tchat grâce au bouton avec le symbole du dé. Cela fera aussi, automatiquement, un test d'effet. Dans les Extras et Défauts, lorsqu'il y en a, vous pouvez voir un petit symbole i à côté, qui vous donne accès à la description du modificateur lorsque vous passez votre souris dessus.
+
+Il s'agit d'un pouvoir alternatif. Il dispose, en plus des informations standards, d'une liste déroulante ("Pouvoir principal : Choisir" dans l'exemple), qui vous permet de l'associer à un autre pouvoir. Ca ne fonctionnera que si le véritable coût total du pouvoir (moins l'effet alternatif, qui coûte 1) est inférieur ou égal au pouvoir principal que vous choisissez. L'effet que ça aura sur la présentation est simple : Un pouvoir alternatif sera mis directement à la suite de son pouvoir principal. Il n'y a pas de limite en nombre de pouvoir alternatif assigné a un pouvoir principal.
+
+Il s'agit d'un pouvoir dynamique. Il peut être alternatif ou non, c'est à dire que vous pouvez choisir un pouvoir principal (toujours via liste déroulante, il s'agit de "Pouvoir principal" dans l'exemple), ce qui en fera un pouvoir alternatif dynamique, avec les mêmes restrictions qu'au-dessus. Si aucun autre pouvoir principal n'est choisi, cela fait du pouvoir, un pouvoir principal et des pouvoirs alternatifs peuvent lui être assignés. La spécificité est qu'il dispose aussi d'une case à droite de "Rang:" qui vous permet de faire varier son rang jusqu'à un coût maximum soit, selon si c'est un pouvoir principal ou non, équivalent à son propre coût ou équivalent au coût de son pouvoir principal.
+
+Il s'agit des talents, avec leur description et leur rang.
+
+Il s'agit des équipements, avec leur coût. Sur la droite, il y a un décompte des Points d'équipements utilisés qui est fait, avec l'actuel / le maximum disponible.
+
+### Importations (A venir dans la prochaine version)
+
+![wiki_6](https://github.com/Zakarik/foundry-mm3/assets/8583530/a5ddd497-e2f0-4a40-9125-788fb54bb617)
+
+Permet de sélectionner un fichier XML exporté depuis Hero Lab pour l'importer sur la fiche. Lisez bien l'avertissement en rouge qui est important.
+Il y a aussi quelques détails importants à noter : 
+
+Les attaques liées aux capacités et qui n'ont pas de compétence de combat seront importées partiellement. Il sera alors nécessaire de régler la défense visée par l'attaque (Parade ou Esquive), ou si le pouvoir ne fait pas de jet d'attaque.
+
+Il sera également nécessaire de sélectionner la défense utilisée pour le jet de défense. Par défaut, ce sera la robustesse qui sera utilisée.
