@@ -50,15 +50,15 @@ Vous pouvez cliquer sur l'abréviation de la caractéristique ("INT") pour chang
 
 **ATTAQUE**
 
-![Attaque](https://github.com/Zakarik/foundry-mm3/assets/8583530/7a67ef2c-911d-4887-989f-5f1a1798f439)
+![Attaque](https://github.com/Zakarik/foundry-mm3/assets/8583530/454d9eed-0ab1-4731-abc4-a8074c823ec0)
 
 L'**encart rouge** vous montre à quoi ressemble une attaque ajoutée automatiquement via une compétence de combat. Vous avez le nom, le score d'Attaque (qui vient de la compétence), quel score il faut obtenir sur le dé pour faire un critique, le rang d'effet du pouvoir et enfin le jet de défense pour se défendre contre l'attaque. Il y a aussi un encart pour noter des détails utiles sur l'attaque.
 
-Le symbole du cahier ouvre les options avancées que vous pouvez voir dans l'**encart bleu**. Dans ces options avancées, vous pouvez régler l'attaque pour qu'elle ne fasse aucun jet d'attaque et affiche uniquement le DD de défense à battre. Il est aussi possible de régler le score de base du jet de défense (15 pour la robustesse et 10 pour les autres, par défaut), auquel s'ajoute le rang d'effet. **Attention **: Si vous changez la défense APRES avoir réglé la base du jet de défense, celui-ci sera remis au score par défaut pour la nouvelle défense.
+Le symbole du cahier ouvre les options avancées que vous pouvez voir dans l'**encart bleu**. Dans ces options avancées, vous pouvez modifier le DD auquel l'attaque est opposé, il est également possible de régler l'attaque pour qu'elle ne fasse aucun jet d'attaque et affiche uniquement le DD de défense à battre (Esquive ou Parade). Il est aussi possible de régler le score de base du jet de défense (15 pour la robustesse et 10 pour les autres, par défaut), auquel s'ajoute le rang d'effet. **Attention **: Si vous changez la défense APRES avoir réglé la base du jet de défense, celui-ci sera remis au score par défaut pour la nouvelle défense.
 
 L'**encart vert** est une attaque ajoutée via le bouton "Ajouter" en bas des attaques. Ca se présente de la même façon qu'une attaque de l'encart rouge, saut que l'attaque n'est pas auto-calculée, et il faut rentrer un score dans la case. La poubelle sur la droite permet de détruire ce genre d'attaque.
 
-Le symbole du cahier ouvre un peu plus d'option sur une attaque personnalisée, comme vous pouvez le voir dans l'**encart jaune**. Vous pouvez ainsi régler, en plus de ce qui a été dit précédemment, sur quelle DD l'attaque se base (Parade ou Esquive) et le nom ("A définir", dans l'exemple).
+Le symbole du cahier ouvre un peu plus d'option sur une attaque personnalisée, comme vous pouvez le voir dans l'**encart jaune**. Vous pouvez ainsi régler, en plus de ce qui a été dit précédemment, le nom ("A définir", dans l'exemple).
 
 **A savoir : Le système prend en charge le ciblage. C'est à dire que si vous ciblez un token ennemi sur le plateau de jeu lors du jet d'attaque, celui-ci indiquera si l'attaque touche ou non. Si l'attaque touche, le défenseur et le MJ auront un bouton au-dessous du jet pour pouvoir lancer directement le jet de défense rentré dans la fiche.**
 
