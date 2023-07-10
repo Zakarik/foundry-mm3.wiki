@@ -75,7 +75,7 @@ Le symbole du cahier ouvre un peu plus d'option sur une attaque personnalisée, 
 
 4. Il s'agit des équipements, avec leur coût. Sur la droite, il y a un décompte des Points d'équipements utilisés qui est fait, avec l'actuel / le maximum disponible.
 
-### Importations (A venir dans la prochaine version)
+### Importations
 
 ![wiki_6](https://github.com/Zakarik/foundry-mm3/assets/8583530/a5ddd497-e2f0-4a40-9125-788fb54bb617)
 
