@@ -4,6 +4,8 @@ _**Bienvenue sur le Wiki du système Mutants & Masterminds 3E pour FoundryVTT**_
 
 [Click here to access the English wiki](https://github.com/Zakarik/foundry-mm3/wiki/English)
 
+***
+
 [Accédez aux astuces / Access tips](https://github.com/Zakarik/foundry-mm3/wiki/Astuces)
 
 [Consultez les modules compatibles / View compatible modules](https://github.com/Zakarik/foundry-mm3/wiki/Modules-compatibles)
