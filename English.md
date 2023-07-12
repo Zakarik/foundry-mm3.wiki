@@ -14,7 +14,7 @@ The system consists of three actor sheets and four object sheets.
 
 ## Character
 ### Information
-![Informations](https://github.com/Zakarik/foundry-mm3/assets/8583530/c8912d45-e638-467b-91df-5b92644ce053)
+![Informations](https://github.com/Zakarik/foundry-mm3/assets/8583530/c3b0c64c-d125-4c5a-8706-1d47aa642ebb)
 1. Real name
 2. Hero / villain name
 3. Personal details
@@ -29,7 +29,7 @@ The system consists of three actor sheets and four object sheets.
 11. Character history.
 
 ### Abilities & Skills
-![Caractéristiques & Compétences](https://github.com/Zakarik/foundry-mm3/assets/8583530/df46bb7a-0a04-49af-9612-85d71ba847c0)
+![Caractéristiques & Compétences](https://github.com/Zakarik/foundry-mm3/assets/8583530/876c916b-7017-4a78-b92b-29cf6da524e3)
 1. Abilities. Only the "Base" column is used for PP calculation, the "Miscellaneous" column being used for all other bonuses.
 2. Skills. The "Total" and "Skills" columns are automatically calculated. The "Rank" column is used to calculate PP. The "Other" column is used for all other bonuses. You can add skills to "Close Combat", "Ranged Combat" and "Expertise" by clicking on the corresponding add buttons. See below for details on _Expertise_. You can make a roll by clicking on the skill name (or on the die symbol for "Close Combat", "Ranged Combat", "Expertise").
 3. This is where you enter your starting PPs and the PPs you earn as you go along, which are used to define your total PPs.
@@ -41,16 +41,17 @@ The system consists of three actor sheets and four object sheets.
 8. This is where you take a few notes and record the conditions you're suffering from.
 
 ***
+
 **EXPERTISE**
 
-![Expertise](https://github.com/Zakarik/foundry-mm3/assets/8583530/5882b4de-458f-4743-b748-15384e747110)
+![Expertise](https://github.com/Zakarik/foundry-mm3/assets/8583530/c2801100-e689-4f1e-bf64-99b16c279671)
 
 It's formatted exactly like the rest, but with a twist.
 You can click on the abilities abbreviation ("INT") to change the linked feature.
 
 **ATTACK**
 
-![Attaque](https://github.com/Zakarik/foundry-mm3/assets/8583530/454d9eed-0ab1-4731-abc4-a8074c823ec0)
+![Attaque](https://github.com/Zakarik/foundry-mm3/assets/8583530/436c9edc-80b1-4c9c-b6c9-5e31d6ac078b)
 
 The **red insert** shows you what an attack added automatically via a combat skill looks like. You have the name, the Attack score (which comes from the skill), what score to get on the die to make a critical, the power's effect rank and finally the defense roll to defend against the attack. There's also an insert for noting useful details about the attack.
 
@@ -63,7 +64,7 @@ The notebook symbol opens up a few more options for a customized attack, as you 
 **Good to know: The system supports targeting. In other words, if you target an enemy token on the board during the attack roll, it will indicate whether or not the attack hits. If the attack does hit, the defender and GM will have a button below the roll to directly launch the defense roll entered in the sheet**.
 
 ### Powers, Advantages and Equipment
-![wiki_5](https://github.com/Zakarik/foundry-mm3/assets/8583530/4c6df87c-9c8a-45c3-8515-bad5a90cedd2)
+![wiki_5](https://github.com/Zakarik/foundry-mm3/assets/8583530/0d6f4674-a653-47e5-a3c1-f4fb348d3c80)
 
 1. The presentation of a standard power. All information is visible, and you can send it into the chat room using the button with the dice symbol. This will also automatically generate an effect test. In Extras and Defects, when there are any, you can see a small i symbol next to it, which gives you access to the modifier description when you move your mouse over it.
 
@@ -77,7 +78,7 @@ The notebook symbol opens up a few more options for a customized attack, as you 
 
 ### Import
 
-![wiki_6](https://github.com/Zakarik/foundry-mm3/assets/8583530/a5ddd497-e2f0-4a40-9125-788fb54bb617)
+![wiki_6](https://github.com/Zakarik/foundry-mm3/assets/8583530/1897e682-7a33-4d32-b4a8-5037858148e3)
 
 Select an XML file exported from Hero Lab to import into the sheet. Be sure to read the important red warning.
 There are also a few important details to note: 
@@ -88,7 +89,7 @@ It will also be necessary to select the defense used for the defense roll. By de
 
 ## Vehicle
 
-![vehicule](https://github.com/Zakarik/foundry-mm3/assets/8583530/ff45925f-ceba-452f-8c38-c8c587c8f483)
+![vehicule](https://github.com/Zakarik/foundry-mm3/assets/8583530/29a0b68f-d0f7-4c40-b9dc-68a93c93f082)
 
 The first tab is similar to, but simpler than, the character tab, so I'm only going to focus on the second tab.
 
@@ -106,7 +107,7 @@ The first tab is similar to, but simpler than, the character tab, so I'm only go
 
 ## QG
 
-![qg](https://github.com/Zakarik/foundry-mm3/assets/8583530/82f99eed-7466-4e32-a36c-1a1fdb9da55e)
+![qg](https://github.com/Zakarik/foundry-mm3/assets/8583530/83094e1d-6ade-4754-b644-d98660886efa)
 
 Very similar to the vehicle, except that only the size (always a drop-down list), toughness and features are included.
 
@@ -114,7 +115,7 @@ The cost is also automatically calculated.
 
 ## Powers
 
-![pouvoirsstandard](https://github.com/Zakarik/foundry-mm3/assets/8583530/3be5eeb7-fde0-41bd-866e-fff9a676de6b)
+![pouvoirsstandard](https://github.com/Zakarik/foundry-mm3/assets/8583530/2d1b612d-b432-47bc-923f-1add74e1f445)
 
 1. Name
 
@@ -138,7 +139,7 @@ The cost is also automatically calculated.
 
 ### Alternative
 
-![pouvoiralternatif](https://github.com/Zakarik/foundry-mm3/assets/8583530/491ec108-febc-4304-96e2-f92ff69ed3cc)
+![pouvoiralternatif](https://github.com/Zakarik/foundry-mm3/assets/8583530/c0612607-29d4-4567-9afd-b57c1485187f)
 
 An alternative power is virtually identical to a standard power, except for the Cost box.
 
@@ -146,7 +147,7 @@ You'll see a "Theoretical total cost" and a "Final total cost". The total theore
 
 ### Dynamics
 
-![pouvoirdynamique](https://github.com/Zakarik/foundry-mm3/assets/8583530/15725b13-a377-4c24-bae8-3e01711ec656)
+![pouvoirdynamique](https://github.com/Zakarik/foundry-mm3/assets/8583530/a319f3aa-9340-4d4a-bc17-11dc6ed820e7)
 
 A dynamic power is, once again, virtually identical to a standard power, except for the Cost box.
 
