@@ -6,6 +6,6 @@ _**Bienvenue sur le Wiki du système Mutants & Masterminds 3E pour FoundryVTT**_
 
 ***
 
-[Accédez aux astuces / Access tips](https://github.com/Zakarik/foundry-mm3/wiki/Astuces)
+[Accédez aux astuces / Access tips](https://github.com/Zakarik/foundry-mm3/wiki/Astuces-%E2%80%90-Tips)
 
 [Consultez les modules compatibles / View compatible modules](https://github.com/Zakarik/foundry-mm3/wiki/Modules-compatibles)
