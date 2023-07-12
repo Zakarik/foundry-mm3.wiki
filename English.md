@@ -1,16 +1,16 @@
 # Introduction
 The system consists of three actor sheets and four object sheets.
 
-**Les acteurs sont :**
-* [Personnage](https://github.com/Zakarik/foundry-mm3/wiki/Fran%C3%A7ais#personnage) : Heroes or villains.
-* [Véhicule](https://github.com/Zakarik/foundry-mm3/wiki/Fran%C3%A7ais#véhicule) : The vehicles.
-* [QG](https://github.com/Zakarik/foundry-mm3/wiki/Fran%C3%A7ais#qg) : Hero/villain HQ(s).
+**The actors are :**
+* [Character](https://github.com/Zakarik/foundry-mm3/wiki/English#character) : Heroes or villains.
+* [Vehicle](https://github.com/Zakarik/foundry-mm3/wiki/English#vehicle) : The vehicles.
+* [HQ](https://github.com/Zakarik/foundry-mm3/wiki/English#hq) : Hero/villain HQ(s).
 
-**Les objets sont :**
-* [Pouvoir](https://github.com/Zakarik/foundry-mm3/wiki/Fran%C3%A7ais#pouvoirs) : Powers.
-* Modificateur : Power modifiers (Extras / Flaws)
-* Talent : Character advantage.
-* Équipement : Character equipment.
+**The items are :**
+* [Powers](https://github.com/Zakarik/foundry-mm3/wiki/English#powers) : Powers.
+* Modifier: Power modifiers (Extras / Flaws)
+* Advantage: Character advantage.
+* Equipment: Character equipment.
 
 ## Character
 ### Information
