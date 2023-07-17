@@ -80,11 +80,16 @@ Le symbole du cahier ouvre un peu plus d'option sur une attaque personnalisée, 
 ![wiki_6](https://github.com/Zakarik/foundry-mm3/assets/8583530/a5ddd497-e2f0-4a40-9125-788fb54bb617)
 
 Permet de sélectionner un fichier XML exporté depuis Hero Lab pour l'importer sur la fiche. Lisez bien l'avertissement en rouge qui est important.
+
+Les QG et Véhicules liés seront importés, en plus d'apparaître dans les équipements, également sous forme de fiche indépendantes.
+
 Il y a aussi quelques détails importants à noter : 
 
 Les attaques liées aux capacités et qui n'ont pas de compétence de combat seront importées partiellement. Il sera alors nécessaire de régler la défense visée par l'attaque (Parade ou Esquive), ou si le pouvoir ne fait pas de jet d'attaque.
 
 Il sera également nécessaire de sélectionner la défense utilisée pour le jet de défense. Par défaut, ce sera la robustesse qui sera utilisée.
+
+Pour l'importation des véhicules et des QG : Les équipements sont rangés dans les particularités, et les "features" ne peuvent pas être importées, et doivent être ajoutées à la main.
 
 ## Véhicule
 
