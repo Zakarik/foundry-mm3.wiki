@@ -80,12 +80,17 @@ The notebook symbol opens up a few more options for a customized attack, as you 
 
 ![wiki_6](https://github.com/Zakarik/foundry-mm3/assets/8583530/1897e682-7a33-4d32-b4a8-5037858148e3)
 
-Select an XML file exported from Hero Lab to import into the sheet. Be sure to read the important red warning.
-There are also a few important details to note: 
+Allows you to select an XML file exported from Hero Lab for import into the sheet. Be sure to read the important red warning.
 
-Attacks linked to abilities that have no combat skill will be partially imported. It will then be necessary to set the defense targeted by the attack (Parry or Dodge), or if the power does not make an attack roll.
+Linked HQs and Vehicles will be imported as independent sheets, in addition to appearing in equipment.
 
-It will also be necessary to select the defense used for the defense roll. By default, toughness will be used.
+There are also a few important details to note:
+
+Ability attacks that have no combat skill will be partially imported. It will then be necessary to set the defense targeted by the attack (Parry or Dodge), or if the power does not make an attack roll.
+
+It will also be necessary to select the defense used for the defense roll. By default, robustness will be used.
+
+For importing vehicles and HQs: equipment is classified under special features, and features cannot be imported, and must be added by hand.
 
 ## Vehicle
 
